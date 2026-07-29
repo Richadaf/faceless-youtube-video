@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Beatsheet"
+message: "If you use Beatsheet in your work, please cite it as below."
+type: software
+abstract: >-
+  An open-source faceless-video pipeline: audio to word-level timestamps to a beat
+  cue sheet to frame images to an MP4 slideshow. Built on faster-whisper and FFmpeg.
+authors:
+  - family-names: "Famoroti"
+    given-names: "Richard A."
+    alias: "Richadaf"
+repository-code: "https://github.com/Richadaf/faceless-youtube-video"
+license: MIT
+version: "1.0.0"
+date-released: "2026-07-29"
+keywords:
+  - faceless-video
+  - video-pipeline
+  - ffmpeg
+  - whisper
+  - speech-to-text
+  - youtube
+  - content-automation

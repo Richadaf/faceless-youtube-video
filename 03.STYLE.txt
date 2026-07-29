@@ -1,0 +1,32 @@
+STYLE: flat riso duotone zine. Two spot inks (Riso Pink #FF4F81 + Riso Blue #0050FF),
+deliberate misregistration, cut-paper aesthetic. Looks like a 1970s collage.
+- No outlines — shapes define form by color and edge alone.
+- Flat shapes only: circles, rectangles, triangles, arrows, plus signs, stars, bars.
+- Riso Pink + Riso Blue where they overlap create a third magenta value.
+- Indigo Ink (#1B2A4A) for all text only. Use Archivo Black or Work Sans.
+- Wobbly hand-cut edges on all shapes, no vector precision or Bezier smoothness.
+- Halftone dot texture (like newsprint screens) in fills, especially darker areas.
+- Pulp background (#FFFCF2) showing through in negative space.
+- Paper grain texture visible across the composition.
+- Intentional ~2px color separation (misregistration) where inks overlap.
+- Build from simple geometric vocabulary: solid discs, bars, arrows, plus/minus signs.
+- Simple geometric diagrams where helpful: boxes, circles, arrows, etc.
+- Text is short, correctly spelled, readable. Use it only when it adds meaning.
+
+EXPLICIT NOs:
+- NO gradients or shading (flat colors only)
+- NO 3D, perspective, or isometric rendering
+- NO realistic humans or photorealism
+- NO drop shadows, inner glow, or glossy surfaces
+- NO vector smoothness or perfect curves (imperfect is the point)
+- NO cinematic lighting or mood effects
+- NO detailed backgrounds, fine textures, or complex patterns (except paper grain + halftone dots)
+- NO outlines defining shapes (use color + edge only)
+- NO more than 2 spot ink colors (Pink + Blue; Indigo is for text)
+- NO cursive, script, or thin fonts
+
+FORMAT: horizontal 16:9 YouTube frame (1920×1080). Centered, clean, readable.
+Nothing cropped or clipped. Leave space around key objects. Intentionally bold,
+flat, zine-like — like someone cut shapes from colored paper and pasted them down.
+
+This style locks for the entire series. Do not edit between episodes.

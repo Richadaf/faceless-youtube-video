@@ -1,0 +1,53 @@
+# Local build notes (not part of the published project)
+IMPLEMENTATION_SUMMARY.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# FFmpeg output
+*.mp4
+*.mkv
+output.*
+*.ffmpeg.log
+
+# Fonts (fetched on first run)
+fonts/*.ttf
+
+# Media (excluded from repo)
+input/*
+!input/.gitkeep
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+
+# Temporary
+*.tmp
+*.temp
+/tmp
+/temp
+*.card.log
+t*.png
+
+# OS
+.DS_Store
+Thumbs.db
+*.aux

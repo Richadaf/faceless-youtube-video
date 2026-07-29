@@ -1,0 +1,4 @@
+[paste 03.STYLE.txt]
+
+Generate this single frame:
+<<the row's `image` description>>

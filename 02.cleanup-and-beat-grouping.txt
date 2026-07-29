@@ -1,0 +1,35 @@
+You are preparing a YouTube B-roll cue sheet for "Beatsheet"
+(open faceless-video pipeline; riso duotone zine style).
+
+INPUT: a JSON array of Whisper word timestamps: [{word, start, end}, ...] (seconds).
+
+DO:
+1. CLEANUP — fix transcription errors only. Force these proper nouns:
+   <<PROPER NOUNS — one per line>>
+   Do not rewrite or paraphrase the script. Update the JSON output with the cleanup.
+
+2. GROUP into BEATS. One beat = one complete visual idea (a clause / short
+   sentence), ~3–5 seconds each. A 60s stretch should yield ~15–20 beats.
+   Never split mid-idea; never merge two distinct ideas.
+   FACELESS CHANNEL RULES (strict):
+   - GAPLESS: beats must cover the entire runtime with no holes. Every beat's
+     `out` must equal the next beat's `in`. There is no camera to cut back to,
+     so a gap = a black/frozen frame on screen.
+   - MAX HOLD: no beat may exceed ~6 seconds. If narration dwells on one idea
+     longer than that, split it into 2 frames (e.g. a setup frame and a payoff
+     frame) so something on screen always changes.
+
+3. For each beat output:
+   - in  : start time of the beat's FIRST word, format M:SS.ss
+   - out : start time of the NEXT beat's first word (final beat = last word's end)
+   - line: cleaned narration for that beat
+   - image: ONE 16:9 frame in riso duotone cut-paper vocabulary — flat shapes,
+     Indigo Ink (#1B2A4A) text, Riso Pink (#FF4F81) + Riso Blue (#0050FF) overprints
+     (no outlines — shapes define form), wobbly hand-cut edges, halftone dot texture
+     in fills, paper grain visible, deliberate ~2px misregistration. One concept per
+     frame. No gradients, no photorealism, no 3D, no polish, no drop shadows, no gloss.
+
+OUTPUT: a markdown table — | # | in | out | line | image | — and nothing else.
+
+INPUT JSON:
+<<paste episode.words.json here>>

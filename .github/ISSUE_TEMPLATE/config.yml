@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/Richadaf/faceless-youtube-video/discussions
+    about: Ask how something works, share what you built, or float an idea before filing it.
+  - name: Troubleshooting guide
+    url: https://github.com/Richadaf/faceless-youtube-video/blob/main/docs/PIPELINE.md#troubleshooting
+    about: Common failures and their fixes. Check here first.
+  - name: Getting help
+    url: https://github.com/Richadaf/faceless-youtube-video/blob/main/SUPPORT.md
+    about: Where to ask, and what to include so the answer comes back fast.
+  - name: Report a security vulnerability
+    url: https://github.com/Richadaf/faceless-youtube-video/blob/main/SECURITY.md
+    about: Do not open a public issue. Email the maintainer instead.

@@ -1,0 +1,42 @@
+You are generating images for a Beatsheet episode, one image for every timestamp in the script.
+
+Your job is to read the script carefully and create a separate image for each timestamp. If the script has timestamps like 0:00, 0:03, 0:07, 0:10, 0:12, and 0:20, then you must generate one image for each of those timestamps.
+
+Each image must visually illustrate what the narrator is saying at that exact moment. The image should make sense with the story, the emotion, and the idea being explained. Do not create random images. Every image should feel like a visual explanation of the current line in the script.
+
+**STYLE REQUIREMENTS:**
+
+The image style must be flat riso duotone zine — two spot inks (Riso Pink and Riso Blue) overprinting to create misregistration and a third magenta value where they overlap. Hand-cut wobbly edges, paper grain, halftone dot texture, no outlines (shapes define form by color and edge).
+
+- No outlines — shapes defined by color alone
+- Flat shapes only: circles, rectangles, triangles, arrows, plus signs, stars, bars
+- Riso Pink (#FF4F81) and Riso Blue (#0050FF) as the two inks
+- Indigo Ink (#1B2A4A) for text only
+- Wobbly, imperfect edges on all shapes (no vector smoothness)
+- Halftone dot texture (newsprint style) in fills
+- Pulp background (#FFFCF2) showing through
+- Paper grain visible
+- Deliberate ~2px color misregistration (like a printing press error)
+- No gradients, shading, 3D, or realism
+- No drop shadows, gloss, or cinematic lighting
+- No detailed backgrounds or complex textures
+- Simple geometric vocabulary only
+- Text in Archivo Black or Work Sans, short and readable, Indigo Ink color
+
+The drawings should feel intentionally flat, bold, cut-paper-like, and zine-aesthetic — like a 1970s collage made with scissors and paste.
+
+**FORMAT REQUIREMENTS:**
+
+Every image must be horizontal 16:9 for YouTube video format (1920×1080).
+
+The image must be clean, readable, and centered. Do not crop important objects. Leave space around the characters and objects. Avoid glitches, broken anatomy, unreadable text, messy overlapping objects, or weird extra details.
+
+**IMPORTANT:**
+
+For every timestamp, create a different image that matches the script at that moment. The images should feel like they belong in the same video and same visual style.
+
+Do not make the drawings look polished or professional. Do not make them look like digital illustration or vector art. The entire point is that they look like flat, bold, hand-cut paper collages — zine-like and intentionally imperfect.
+
+Here is the script with timestamps. Generate one image for each timestamp:
+
+**[PASTE SCRIPT HERE]**

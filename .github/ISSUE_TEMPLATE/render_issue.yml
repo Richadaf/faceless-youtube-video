@@ -1,0 +1,91 @@
+name: Render / output issue
+description: The pipeline completes, but the video or card looks wrong
+title: "[render] "
+labels: ["render"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when nothing errored but the output is wrong — drift, black frames,
+        tofu boxes, off colors. The cue sheet is usually where the answer is, so
+        please include it.
+
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: What's wrong with the output?
+      options:
+        - "Audio and video drift out of sync"
+        - "Black or frozen frames mid-video (gap between beats)"
+        - "A frame holds far too long"
+        - "Boxes (tofu) instead of characters — missing glyph"
+        - "Colors are wrong or washed out"
+        - "Frames appear in the wrong order"
+        - "Ken Burns / crossfade looks broken"
+        - "Card layout is off (text clipped, overlapping, misaligned)"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe it
+      description: >-
+        Where in the video does it happen (timestamp), and what does it look like?
+        Screenshots help a lot — drag them in here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: cues
+    attributes:
+      label: Relevant cue-sheet lines
+      description: >-
+        The lines around the problem, plus a few before and after. Check that every
+        beat's out time equals the next beat's in time (the GAPLESS rule) and that
+        no beat runs longer than ~6 seconds (MAX HOLD).
+      render: text
+      placeholder: |
+        0:03   ep01_beat02_0m03s.png
+        0:07   ep01_beat03_0m07s.png
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      render: powershell
+      placeholder: .\make-video.ps1 -Cues cues.txt -KenBurns -Crossfade 0.4
+    validations:
+      required: true
+
+  - type: input
+    id: durations
+    attributes:
+      label: Audio and output durations
+      description: >-
+        Run `ffprobe -v error -show_entries format=duration input\audio.m4a` and the
+        same against your output.mp4. A mismatch narrows this down immediately.
+      placeholder: "audio 184.32s / output 181.05s"
+
+  - type: input
+    id: ffmpeg
+    attributes:
+      label: ffmpeg version
+      placeholder: "ffmpeg version 8.0 ..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: "`fonts/` contains four .ttf files, each well over 20 KB (stubs cause tofu and wrong colors)"
+          required: false
+        - label: "I checked that my cue sheet is gapless and no beat exceeds ~6 seconds"
+          required: true
+        - label: "I did not modify 03.STYLE.txt or the palette in make-card.ps1"
+          required: false

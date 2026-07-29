@@ -1,0 +1,73 @@
+name: Feature request
+description: Suggest a capability or improvement
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beatsheet stays useful by staying small. Please read
+        [CONTRIBUTING.md — What Will Be Rejected](https://github.com/Richadaf/faceless-youtube-video/blob/main/CONTRIBUTING.md#what-will-be-rejected)
+        before filing; some things are locked on purpose (the art direction in
+        `03.STYLE.txt`, machine-path parameterization, no vendored binaries).
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you hitting?
+      description: >-
+        Describe the situation, not the solution. "I have to hand-edit timecodes
+        every time X" is more useful than "add a --fix-timecodes flag".
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like it to do?
+      description: If you have a specific interface in mind (flags, file format), sketch it.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which part of the pipeline does this touch?
+      multiple: true
+      options:
+        - "1 — Transcription"
+        - "2 — Beat grouping prompt"
+        - "3 — Style block"
+        - "4 — Frame generation prompts"
+        - "5 — Card rendering (make-card.ps1)"
+        - "5 — Video assembly (make-video.ps1)"
+        - "Tooling / setup"
+        - "Documentation"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried instead?
+      description: Workarounds, other tools, or why the existing parameters don't cover it.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: "This doesn't change the locked art direction in 03.STYLE.txt"
+          required: false
+        - label: "This doesn't add a new runtime dependency (or I've explained why it needs one)"
+          required: false
+        - label: "I searched existing issues and discussions"
+          required: true
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Would you be willing to implement this?
+      options:
+        - label: "Yes, I'd open a PR"
+          required: false

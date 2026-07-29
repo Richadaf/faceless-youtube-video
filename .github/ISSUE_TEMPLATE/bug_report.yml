@@ -1,0 +1,104 @@
+name: Bug report
+description: A script errors out, crashes, or does something clearly wrong
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please check
+        [docs/PIPELINE.md — Troubleshooting](https://github.com/Richadaf/faceless-youtube-video/blob/main/docs/PIPELINE.md#troubleshooting)
+        first; it covers the most common failures.
+
+        If the video *renders* but looks wrong (drift, black frames, tofu glyphs),
+        use the **Render / output issue** template instead.
+
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which pipeline step failed?
+      options:
+        - "1 — Transcribe (01.transcribe.py / tools/transcribe_words.py)"
+        - "2 — Cleanup and beat grouping (LLM prompt)"
+        - "3 — Style block"
+        - "4 — Frame generation prompts"
+        - "5 — Card rendering (make-card.ps1)"
+        - "5 — Video assembly (make-video.ps1)"
+        - "Setup (tools/fetch-fonts.ps1, install, PATH)"
+        - "Other / not sure"
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Exact command you ran
+      description: Copy-paste it, including all parameters.
+      render: powershell
+      placeholder: .\make-video.ps1 -Cues cues.txt -KenBurns -Crossfade 0.4
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened
+      description: Include the full error text.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: >-
+        The `.card.log` file if a card render failed, or the ffmpeg output.
+        Long logs are fine — paste them here rather than summarizing.
+      render: text
+
+  - type: input
+    id: os
+    attributes:
+      label: OS and PowerShell version
+      description: "Run: `$PSVersionTable.PSVersion`"
+      placeholder: "Windows 11 26200, PowerShell 5.1.26200.1"
+    validations:
+      required: true
+
+  - type: input
+    id: ffmpeg
+    attributes:
+      label: ffmpeg version
+      description: "Run: `ffmpeg -version` — the first line is enough"
+      placeholder: "ffmpeg version 8.0 ..."
+    validations:
+      required: true
+
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      description: "Run: `python --version`. Write 'n/a' if the failure isn't in step 1."
+      placeholder: "Python 3.12.4"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: "I ran `.\\tools\\fetch-fonts.ps1` and `fonts/` contains four .ttf files"
+          required: false
+        - label: "I checked the Troubleshooting section in docs/PIPELINE.md"
+          required: true
+        - label: "I searched existing issues for this problem"
+          required: true
