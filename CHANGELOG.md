@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Optional Windows desktop interface (`beatsheet_studio.py`) for the existing
+  transcription, frame-import, cue-sheet, and video-render workflow.
+
 - Open-source community files: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` (Contributor
   Covenant 2.1), `COPYING.md`, `SECURITY.md`, `SUPPORT.md`, `AUTHORS.md`, `CITATION.cff`,
   `.editorconfig`, and `.github/` issue and pull-request templates.

@@ -38,6 +38,19 @@ python 01.transcribe.py episode.m4a
 
 See `docs/PIPELINE.md` for the complete per-episode SOP.
 
+## Optional desktop interface
+
+On Windows, launch the standard-library GUI with:
+
+```powershell
+python beatsheet_studio.py
+```
+
+It provides buttons for adding narration and generated frames, transcription,
+opening the existing prompt files, and rendering the finished video. The GUI
+runs the same scripts documented above; ffmpeg/ffprobe and `faster-whisper`
+must still be installed as described in Requirements.
+
 ## File Structure
 
 ```
